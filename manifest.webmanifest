@@ -1,0 +1,8 @@
+{
+  "name": "상도노래방 안내",
+  "short_name": "상도노래방",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#03181d",
+  "theme_color": "#062d33"
+}
